@@ -7,7 +7,7 @@ Dokumentasi API otomatis di: http://127.0.0.1:8000/docs
 # import = "ambil" library dari luar supaya bisa dipakai di file ini
 import json   # library bawaan Python untuk baca/tulis format JSON
 import os     # library bawaan Python untuk urusan file & folder
-from typing import List, Optional   # cuma label tipe data, tidak wajib tapi bikin kode jelas
+from typing import List, Optional   
 
 from fastapi import FastAPI, HTTPException   # library untuk bikin REST API
 from pydantic import BaseModel                # library untuk validasi bentuk data
@@ -36,14 +36,14 @@ class Produk:
     @property
     def kode(self):
         # return = kata kunci untuk "mengembalikan hasil" dari function,
-        # begitu ketemu return, function langsung berhenti di situ
+        # begitu ketemu return, function langsung berhenti
         return self._kode
 
     @property
     def nama(self):
         return self._nama
 
-    # @nama.setter = pasangan dari @property di atas, dipakai supaya
+    # @nama.setter = pasangan dari @property, dipakai supaya
     # kita bisa MENGUBAH nilai lewat: objek.nama = "Baru"
     @nama.setter
     def nama(self, value):
@@ -57,7 +57,7 @@ class Produk:
     def harga(self, value):
         self._harga = value
 
-    # def biasa (tanpa @property) -> harus dipanggil pakai kurung: objek.info()
+    # def biasa (tanpa @property) harus dipanggil pakai kurung: objek.info()
     def info(self):
         # f"..." = f-string, cara menggabungkan teks dengan nilai variabel
         return f"[{self._kode}] {self._nama} - Rp{self._harga:,}"
@@ -70,7 +70,7 @@ class Produk:
 # =====================================================================
 # 2. CLASS BARANG (Child Class) - Inheritance & Polymorphism
 # =====================================================================
-# class Barang(Produk) -> tanda kurung (Produk) artinya Barang MEWARISI
+# class Barang(Produk) tanda kurung (Produk) artinya Barang MEWARISI
 # semua yang dipunyai Produk, tanpa perlu nulis ulang
 class Barang(Produk):
     """Barang mewarisi seluruh atribut & method dari Produk (Inheritance),
