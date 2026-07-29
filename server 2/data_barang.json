@@ -1,0 +1,26 @@
+[
+  {
+    "kode": "A02",
+    "nama": "Sabun Mandi",
+    "harga": 2000,
+    "stok": 20
+  },
+  {
+    "kode": "A03",
+    "nama": "Sabun Cucian",
+    "harga": 1000,
+    "stok": 300
+  },
+  {
+    "kode": "A04",
+    "nama": "Fanta",
+    "harga": 10000,
+    "stok": 10
+  },
+  {
+    "kode": "A05",
+    "nama": "Sirup Marjan",
+    "harga": 50000,
+    "stok": 20
+  }
+]
